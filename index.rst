@@ -8,7 +8,9 @@ Quernel documentation
 
 Welcome to the Quernel documentation tree! In here i plan to write
 guides, show how to use the Quernel and explain how certain systems work in detail. 
-You can get the Quernel's source code `here <https://github.com/64ArthurAraujo/Quernel>`_
+
+You can get the Quernel's source code `here <https://github.com/64ArthurAraujo/Quernel>`_ and the
+documentation source `here <https://github.com/64ArthurAraujo/QuerDoc>`_
 
 ===============
 Getting Started
