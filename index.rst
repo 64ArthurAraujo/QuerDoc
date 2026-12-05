@@ -23,3 +23,18 @@ Guides on how to setup and start playing with the Quernel
    :caption: Usage guides
 
    Installation guide <installation>
+
+
+=======================
+Internals documentation
+=======================
+
+This section contains documentation about the internals
+and detailed explanations of how some systems work.
+
+.. toctree::
+   :maxdepth: 1
+   :caption: File Systems
+
+   Ext2: How mounting works <ext2_mounting>
+
