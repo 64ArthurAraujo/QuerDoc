@@ -7,7 +7,7 @@ Quernel documentation
 =====================
 
 Welcome to the Quernel documentation tree! In here i plan to write
-guide, show how to use the Quernel and explain how certain systems work in detail. 
+guides, show how to use the Quernel and explain how certain systems work in detail. 
 You can get the Quernel's source code `here <https://github.com/64ArthurAraujo/Quernel>`_
 
 ===============
