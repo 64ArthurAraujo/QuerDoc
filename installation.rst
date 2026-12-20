@@ -40,9 +40,7 @@ Linux that will be useless because we are not a Linux program.
 Luckily there is no need to compile GCC as a cross compiler yourself
 as there is already someone that did this step for us: https://github.com/lordmilko/i686-elf-tools/releases/tag/15.2.0
 
-Download from the release for your OS and extract it. Now that we have the GCC and LD you will
-need to change the ``CC`` and ``LD`` variables inside the Quernel's Makefile change both
-to the directory that your previously downloaded GCC and LD are at.
+Download the release for your OS, create a new folder called "build" inside the quernel's root folder and extract the i686-elf-tools inside of it.
 
 ====
 NASM
